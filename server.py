@@ -1,7 +1,7 @@
 import threading
 import socket
 
-host = "127.0.0.1"
+host = socket.gethostbyname(socket.gethostname())
 port = 44444
 
 server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
